@@ -13,6 +13,7 @@ from . import (
     plotting,
     portfolio,
     scorecard,
+    stress,
     stats,
     validation,
     vasicek,
@@ -20,6 +21,6 @@ from . import (
 
 __all__ = [
     "binning", "calibration", "capital", "data", "ead", "ifrs9", "lgd", "loans",
-    "low_default", "plotting", "portfolio", "scorecard", "stats", "validation", "vasicek",
+    "low_default", "plotting", "portfolio", "scorecard", "stats", "stress", "validation", "vasicek",
 ]
 __version__ = "0.1.0"
